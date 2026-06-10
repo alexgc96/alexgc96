@@ -1,16 +1,25 @@
 ## Howdy
 
-<!--
-**alexgc96/alexgc96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  ![Please God dammit - Jurassic
+  Park](https://i.makeagif.com/media/3-27-2023/tOSUJB.gif)
 
-Here are some ideas to get you started:
+  Bash scripts, small web apps, and the occasional larger project.
+  Most things I build for the studio end up here eventually.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ---
+
+  ### what lives here
+  - **StudioOS** *(coming soon)* — workflow OS for a small digital art studio
+  - Bash utilities — file wrangling, pipeline helpers, the usual
+  - Web stuff — mostly vanilla or lightweight Flask
+
+  ---
+
+  ### elsewhere
+  [analogtrsh.com](https://analogtrsh.com) · [Frame
+  Buffer](https://frame-buffer.neocities.org) · [Research
+  Cryptozoology](https://researchcryptozoology.blogspot.com)
+
+  ---
+
+  *mid-2014 MacBook Pro still running.*
