@@ -22,4 +22,4 @@
 
   ---
 
-  *mid-2014 MacBook Pro still running.*
+  *all still runnin' on a mid-2014 MacBook Pro.*
