@@ -16,7 +16,7 @@
   ---
 
   ### elsewhere
-  [analogtrsh.com](https://analogtrsh.com) · [Frame
+  [dev.analogtrsh.com](https://dev.analogtrsh.com) · [Frame
   Buffer](https://frame-buffer.neocities.org) · [Research
   Cryptozoology](https://research-cryptozoology.lat)
 
